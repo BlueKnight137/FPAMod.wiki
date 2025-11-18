@@ -3,7 +3,7 @@ Before beginning I recommend becoming familiar with the very basics of [creating
 
 Once an empty resource pack has been created it should be simple to add animations.
 
-There are two core concepts related to animations: _**Animations**_ and _**animation sets**_
+There are two core resources related to animations: _**Animations**_ and _**animation sets**_
 
 _**[Animations](https://github.com/BlueKnight137/FPAMod/wiki/Animations)**_ are objects describing how an item should be moved on the screen. It has no knowledge of what that item is (which is good for reusability). They reside under `assets/<your_namespace>/animations`.
 
