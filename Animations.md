@@ -90,7 +90,7 @@ Here's what each field does:
   * used to specify what tweenings should be used for the keyframes
   * we wont dive into it for now
 
-We should also create an appropriate Animation set for this animation. We won't discuss how these work here.
+We should also create an appropriate Animation set for this animation. A more in depth look into them can be found [here](https://github.com/BlueKnight137/FPAMod/wiki/Animation-Sets).
 ```json
 {
   "version": "1",
