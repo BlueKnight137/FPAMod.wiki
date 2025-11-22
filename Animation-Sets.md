@@ -1,3 +1,4 @@
+# Basic example
 Animation sets are json objects that link animations to certain item actions.
 
 Here's an example of how one of these objects look:
@@ -63,3 +64,15 @@ It consists of the following fields:
   * These objects have the following fields:
     * `type`: The type of action for which this animation will play.
     * `animation`: The animation that will play.
+
+# List of animation types
+* `fpamod:idle`: Played when the player is not doing anything.
+* `fpamod:attack`: Played when the player is attacking an entity.
+* `fpamod:crit`: Played when the player is attacking an entity and is dealing critical damage.
+* `fpamod:mine`: Played when the player is mining a block.
+* `fpamod:interact_with_block`: Played when the player is interacting with a block (opening chests, flicking levers etc...)
+* `fpamod:using_item`: Played when the player is using the item (eating food, throwing snowball etc...)
+* `fpamod:miss`: Played when the player is swinging the item without it mining a block or attacking an entity.
+* `fpamod:equip`: Played when the player is equiping the item.
+* `fpamod:unequip`: Played when the player is unequiping an item.
+* `fpamod:inspect`: Played when the player is inspecting the item.
