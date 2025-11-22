@@ -100,7 +100,7 @@ We should also create an appropriate Animation set for this animation. We won't 
   "animations": [
     {
       "type": "fpamod:miss",
-      "animation": "your_namespace:animations/example"
+      "animation": "your_namespace:example"
     }
   ]
 }
