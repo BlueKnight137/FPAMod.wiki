@@ -40,27 +40,27 @@ Let's say we want to create a new swing animation for diamond shovels. Let that 
     "rotation": [0, -90, 135],
     "scale": [0.68, 0.68, 0.68]
   },
-  "keyFrames": [
+  "keyframes": [
     {
       "transformation": {
         "translation": [0.630625, -0.32, -0.649375],
         "rotation": [0, 110, 0]
       },
-      "timeStamp": 0
+      "timestamp": 0
     },
     {
       "transformation": {
         "translation": [0.630625, -0.4, -0.3],
         "rotation": [20, 10, 20]
       },
-      "timeStamp": 0.5
+      "timestamp": 0.5
     },
     {
       "transformation": {
         "translation": [0.630625, -0.32, -0.649375],
         "rotation": [0, 110, 0]
       },
-      "timeStamp": 1
+      "timestamp": 1
     }
   ],
   "tweenings": []
@@ -74,7 +74,7 @@ Here's what each field does:
   * Applies a transformation to the item before the animation's transformation begin
   * This is useful for getting your item into a specific orientation that will make it easier to animate (in regards to rotation like yaw, pitch and roll)
   * For this instance we scale down and rotate the item slightly
-* `keyFrames`
+* `keyframes`
   * Contains the keyframes of the animation.
   * A keyframe needs the following fields:
     * `transformation`
@@ -127,13 +127,13 @@ Let's change that. Let's say we want a linear animation, meaning each value will
     "rotation": [0, -90, 135],
     "scale": [0.68, 0.68, 0.68]
   },
-  "keyFrames": [
+  "keyframes": [
     {
       "transformation": {
         "translation": [0.630625, -0.32, -0.649375],
         "rotation": [0, 110, 0]
       },
-      "timeStamp": 0,
+      "timestamp": 0,
       "tags": [
         "start"
       ]
@@ -143,14 +143,14 @@ Let's change that. Let's say we want a linear animation, meaning each value will
         "translation": [0.5, -0.4, -2],
         "rotation": [20, 10, 20]
       },
-      "timeStamp": 0.5
+      "timestamp": 0.5
     },
     {
       "transformation": {
         "translation": [0.630625, -0.32, -0.649375],
         "rotation": [0, 110, 0]
       },
-      "timeStamp": 1,
+      "timestamp": 1,
       "tags": [
         "end"
       ]
