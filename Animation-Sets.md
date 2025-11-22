@@ -10,43 +10,43 @@ Here's an example of how one of these objects look:
     "animations": [
         {
             "type": "fpamod:idle",
-            "animation": "your_namespace:animations/sword_idle"
+            "animation": "your_namespace:sword_idle"
         },
         {
             "type": "fpamod:crit",
-            "animation": "your_namespace:animations/sword_crit"
+            "animation": "your_namespace:sword_crit"
         },
         {
             "type": "fpamod:attack",
-            "animation": "your_namespace:animations/sword_attack"
+            "animation": "your_namespace:sword_attack"
         },
         {
             "type": "fpamod:mine",
-            "animation": "your_namespace:animations/sword_mine"
+            "animation": "your_namespace:sword_mine"
         },
         {
             "type": "fpamod:interact_with_block",
-            "animation": "your_namespace:animations/sword_interact_block"
+            "animation": "your_namespace:sword_interact_block"
         },
         {
             "type": "fpamod:using_item",
-            "animation": "your_namespace:animations/sword_mine"
+            "animation": "your_namespace:sword_mine"
         },
         {
             "type": "fpamod:miss",
-            "animation": "your_namespace:animations/sword_attack"
+            "animation": "your_namespace:sword_attack"
         },
         {
             "type": "fpamod:equip",
-            "animation": "your_namespace:animations/sword_equip"
+            "animation": "your_namespace:sword_equip"
         },
         {
             "type": "fpamod:unequip",
-            "animation": "your_namespace:animations/sword_unequip"
+            "animation": "your_namespace:sword_unequip"
         },
         {
             "type": "fpamod:inspect",
-            "animation": "your_namespace:animations/sword_inspect"
+            "animation": "your_namespace:sword_inspect"
         }
     ]
 }
