@@ -1,1 +1,0 @@
-Pages about how to get started with making your own animation pack.
