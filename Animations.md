@@ -110,7 +110,7 @@ _Note: `your_namespace` is placeholder for your resourcepack's namespace. You sh
 
 Here is how this animation should look like in game:
 
-![shovel_example_1](https://github.com/user-attachments/assets/427c54cf-8887-48d2-8c3f-d5d2aac6c516)
+![static_example](https://github.com/user-attachments/assets/f7d833eb-8ba5-4dac-b7e3-c8bfbf16842d)
 
 *TIP: Use F3+T to reload the resourcepack. This way you can reload the animations without having to restart the game.*
 
@@ -182,4 +182,5 @@ Let's dissect what a tweening json object consists of:
 
 The animation should now look like this:
 
-![shovel_example_2](https://github.com/user-attachments/assets/4fcfa7f9-eac8-4a56-a666-d31a7694897b)
+![linear_example](https://github.com/user-attachments/assets/2374555f-7f0f-4d77-8fd8-f2848fe25b78)
+
