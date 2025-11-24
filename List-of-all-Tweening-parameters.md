@@ -8,7 +8,7 @@ As a foreword: I won't explain the mathematics of each tweener. You should look 
   * Has two arguments which are the starting and ending gradient, or in otherwords the speed of the animation at the first and last keyframe.
 * `fpamod:natural_cubic`: Cubic interpolation between keyframes (aka natural cubic [spline](https://en.wikipedia.org/wiki/Spline_(mathematics)))
 
-# List of Tweening types
+# List of Tweening selectors
 * `fpamod:full`: Does tweening on all the transformation parameters of the keyframes.
 * `fpamod:translation`: Does tweening on only the translation parameters of the keyframes.
 * `fpamod:rotation`: Does tweening on only the rotation parameters of the keyframes.
