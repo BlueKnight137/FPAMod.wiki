@@ -158,7 +158,9 @@ Let's change that. Let's say we want a linear animation, meaning each value will
   ],
   "tweenings": [
     {
-      "type": "fpamod:full",
+      "selectors": [
+        "fpamod:full"
+      ],
       "tweener": "fpamod:linear",
       "startTag": "start",
       "endTag": "end"
@@ -168,7 +170,7 @@ Let's change that. Let's say we want a linear animation, meaning each value will
 ```
 
 Let's dissect what a tweening json object consists of:
-* `type`
+* `selectors`
   * Describes what transformation (translation, rotation, scale) should be affected by our tweening.
   * In our case `fpamod:full` will tell the mod to tween over every transformation.
 * `tweener`
