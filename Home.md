@@ -10,3 +10,4 @@ Here you will find a guide on how to create animations using json.
 ## Useful information
 1. [List of all Tweening parameters](https://github.com/BlueKnight137/FPAMod/wiki/List-of-all-Tweening-parameters)
 2. [List of useful transformations](https://github.com/BlueKnight137/FPAMod/wiki/List-of-useful-transformations)
+3. [Tips and tricks](https://github.com/BlueKnight137/FPAMod/wiki/Tips-and-Tricks)
